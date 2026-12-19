@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestResult xmlns="http://nist.gov" id="xccdf_org.open-scap_testresult_cis_workstation_l1" start-time="2026-12-19T18:00:00" end-time="2026-12-19T18:00:15">
+  <target>fedora-workstation</target>
+  <rule-result idref="xccdf_org.ssgproject.content_rule_service_firewalld_enabled" severity="medium">
+    <result>pass</result>
+  </rule-result>
+  <rule-result idref="xccdf_org.ssgproject.content_rule_ensure_gpgcheck_globally_activated" severity="high">
+    <result>pass</result>
+  </rule-result>
+  <rule-result idref="xccdf_org.ssgproject.content_rule_sshd_disable_root_login" severity="medium">
+    <result>fail</result>
+  </rule-result>
+  <rule-result idref="xccdf_org.ssgproject.content_rule_accounts_tmout" severity="medium">
+    <result>fail</result>
+  </rule-result>
+  <rule-result idref="xccdf_org.ssgproject.content_rule_sysctl_net_ipv4_conf_all_rp_filter" severity="medium">
+    <result>fail</result>
+  </rule-result>
+</TestResult>
